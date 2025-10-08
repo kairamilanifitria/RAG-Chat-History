@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sentence-transformers
+transformers
+torch
+flair
+supabase
+python-dotenv
+openai>=1.0.0
+numpy
+scipy
