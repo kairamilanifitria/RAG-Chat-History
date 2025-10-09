@@ -118,9 +118,9 @@ Older turns accessed more frequently — **expected behavior confirmed.**
 
 | Turn | Composite | Rank       | Highlights                    |
 | ---- | --------- | ---------- | ----------------------------- |
-| 2    | **0.753** | 🥇 Highest | Balanced saliency + frequency |
-| 3    | **0.749** | 🥈 Second  | High saliency ("IMPORTANT")   |
-| 1    | **0.734** | 🥉 Third   | Strong baseline               |
+| 2    | **0.753** |  Highest | Balanced saliency + frequency |
+| 3    | **0.749** |  Second  | High saliency ("IMPORTANT")   |
+| 1    | **0.734** |  Third   | Strong baseline               |
 | 4    | 0.714     | 4th        | Normal query                  |
 | 5    | 0.692     | 5th        | Newly created                 |
 
