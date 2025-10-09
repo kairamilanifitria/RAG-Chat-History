@@ -1,16 +1,16 @@
-# 🧠 Chat History Memory System
+#  Chat History Memory System
 
 > Intelligent Chat Memory Retrieval, Ranking, and Summarization
 
 ---
 
-## 🚀 Overview
+##  Overview
 
 The **Chat History Memory System** is an intelligent memory module for conversational AI — built to store, recall, and prioritize past chat history in a way that mimics human memory.
 
 Instead of recalling every message, it uses **semantic embeddings**, **saliency scoring**, and **multi-factor composite ranking** to retrieve only the most relevant and useful information for each new query.
 
-### ✨ Key Features
+###  Key Features
 
 * Contextual memory injection for LLMs
 * Entity extraction for long-term knowledge building
@@ -20,7 +20,7 @@ Instead of recalling every message, it uses **semantic embeddings**, **saliency 
 
 ---
 
-## 🧩 System Architecture
+##  System Architecture
 
 | File                   | Description                                                                                          |
 | ---------------------- | ---------------------------------------------------------------------------------------------------- |
@@ -34,7 +34,7 @@ Instead of recalling every message, it uses **semantic embeddings**, **saliency 
 
 ---
 
-## 💡 Project Concept
+##  Project Concept
 
 Human memory is **selective** and **context-dependent** — not perfect recall. This system simulates that:
 
@@ -45,7 +45,7 @@ Human memory is **selective** and **context-dependent** — not perfect recall. 
 
 ---
 
-## 🧮 Core Scoring Components
+## Core Scoring Components
 
 ### 1. **Saliency Score**
 
@@ -114,7 +114,7 @@ Priority labels (`high`, `medium`, `low`) boost the score by +0.3 / +0.1.
 
 ---
 
-## 🔄 Processing Flow
+##  Processing Flow
 
 ### Main Flow (`POST /chat`)
 
@@ -147,7 +147,7 @@ Priority labels (`high`, `medium`, `low`) boost the score by +0.3 / +0.1.
 
 ---
 
-## 🗄️ Database Schema (Supabase)
+##  Database Schema (Supabase)
 
 **Table: `chat_history`**
 
@@ -174,7 +174,7 @@ Priority labels (`high`, `medium`, `low`) boost the score by +0.3 / +0.1.
 
 ---
 
-## ⚙️ Configuration
+##  Configuration
 
 All settings are managed in `.env` (validated via `config.py`).
 
@@ -200,7 +200,7 @@ WEIGHT_FREQUENCY=0.1
 
 ---
 
-## 🧠 Strategy & Design Rationale
+## Strategy & Design Rationale
 
 | Design Choice                        | Reason                                        |
 | ------------------------------------ | --------------------------------------------- |
@@ -214,14 +214,10 @@ WEIGHT_FREQUENCY=0.1
 
 ---
 
-## 🩺 Health Check
+##  Health Check
 
 **Endpoint:** `GET /health`
 
 Verifies configuration and returns memory system status.
 
 ---
-
-### 👩‍💻 Author
-
-Created with ❤️ by the ML team
