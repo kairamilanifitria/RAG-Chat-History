@@ -1,16 +1,16 @@
-# 🧪 Complete Testing Guide (Swagger UI)
+#  Complete Testing Guide (Swagger UI)
 
 This guide provides a clean step-by-step procedure to test the Chat Memory System API using **Swagger UI**.
 
 ---
 
-## ⚙️ Step 1: Start the Server
+##  Step 1: Start the Server
 
 ```bash
 python main.py
 ```
 
-## 🌐 Step 2: Open Swagger UI
+##  Step 2: Open Swagger UI
 
 ```
 http://127.0.0.1:5000/docs
@@ -18,9 +18,9 @@ http://127.0.0.1:5000/docs
 
 ---
 
-## 🧩 Test Sequence
+##  Test Sequence
 
-### ✅ Test 1: Health Check
+###  Test 1: Health Check
 
 **Endpoint:** `GET /health`
 
@@ -43,7 +43,7 @@ http://127.0.0.1:5000/docs
 
 ---
 
-### 🧠 Test 2: First Chat Turn (Memory Disabled)
+###  Test 2: First Chat Turn (Memory Disabled)
 
 **Endpoint:** `POST /chat`
 
@@ -77,7 +77,7 @@ http://127.0.0.1:5000/docs
 
 ---
 
-### 🧠 Test 3: Second Chat Turn (Memory Enabled)
+###  Test 3: Second Chat Turn (Memory Enabled)
 
 **Endpoint:** `POST /chat`
 
@@ -116,7 +116,7 @@ http://127.0.0.1:5000/docs
 
 ---
 
-### 🧠 Test 4: Third Chat Turn (Context Summary Generated)
+###  Test 4: Third Chat Turn (Context Summary Generated)
 
 **Endpoint:** `POST /chat`
 
@@ -156,7 +156,7 @@ http://127.0.0.1:5000/docs
 
 ---
 
-### 🧠 Test 5: Retrieve Memories
+###  Test 5: Retrieve Memories
 
 **Endpoint:** `GET /memories/retrieve`
 
@@ -203,7 +203,7 @@ threshold = 0.0
 
 ---
 
-### 🧠 Test 6–7: Build More Chat History
+###  Test 6–7: Build More Chat History
 
 **Test 6:** Fourth Turn
 
@@ -229,7 +229,7 @@ threshold = 0.0
 
 ---
 
-### 🧠 Test 8: Retrieve Again (Frequency Growth)
+###  Test 8: Retrieve Again (Frequency Growth)
 
 **Endpoint:** `GET /memories/retrieve`
 
@@ -256,7 +256,7 @@ threshold = 0.0
 
 ---
 
-### 📊 Test 9: Session Statistics
+###  Test 9: Session Statistics
 
 **Endpoint:** `GET /session/stats`
 
@@ -286,7 +286,7 @@ session_id = swagger_test_001
 
 ---
 
-## ✅ Final Verification Checklist
+##  Final Verification Checklist
 
 * [ ] Server starts without configuration errors
 * [ ] `/health` shows `memory_enabled: true`
@@ -301,7 +301,7 @@ session_id = swagger_test_001
 
 ---
 
-## 🧾 Database Verification (Supabase)
+##  Database Verification (Supabase)
 
 **Query:**
 
@@ -326,5 +326,3 @@ ORDER BY turn_index;
 * Recently accessed: high composite (≥ 0.7)
 
 ---
-
-✅ **All tests passed** → Memory system behaves correctly under realistic chat scenarios.
