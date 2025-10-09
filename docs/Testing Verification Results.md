@@ -1,10 +1,10 @@
-# ✅ Testing Verification Results
+#  Testing Verification Results
 
 Comprehensive validation of the Chat Memory System — **all metrics confirmed correct**.
 
 ---
 
-## 🧠 Turn-by-Turn Verification
+##  Turn-by-Turn Verification
 
 ### **Turn 1 – Introduction**
 
@@ -78,9 +78,9 @@ Comprehensive validation of the Chat Memory System — **all metrics confirmed c
 
 ---
 
-## 📊 Key Observations
+##  Key Observations
 
-### 1️⃣ **Saliency Scores**
+###  **Saliency Scores**
 
 | Turn    | Score    | Notes                     |
 | ------- | -------- | ------------------------- |
@@ -88,11 +88,11 @@ Comprehensive validation of the Chat Memory System — **all metrics confirmed c
 | 2       | **0.90** | Strong (many entities)    |
 | 1, 4, 5 | **0.80** | Normal baseline           |
 
-✅ Perfect differentiation between normal and high-priority inputs.
+ Perfect differentiation between normal and high-priority inputs.
 
 ---
 
-### 2️⃣ **Frequency Growth**
+### 2️ **Frequency Growth**
 
 | Turn | Access Count | Frequency Score | Formula |
 | ---- | ------------ | --------------- | ------- |
@@ -102,11 +102,11 @@ Comprehensive validation of the Chat Memory System — **all metrics confirmed c
 | 4    | 1            | 0.693           | log(2)  |
 | 5    | 0            | 0.000           | log(1)  |
 
-✅ Perfect **logarithmic growth pattern** — matches formula.
+Perfect **logarithmic growth pattern** — matches formula.
 
 ---
 
-### 3️⃣ **Access Count Decay**
+### **Access Count Decay**
 
 **Pattern:** `4 → 3 → 2 → 1 → 0`
 
@@ -114,7 +114,7 @@ Older turns accessed more frequently — **expected behavior confirmed.**
 
 ---
 
-### 4️⃣ **Composite Scores**
+### **Composite Scores**
 
 | Turn | Composite | Rank       | Highlights                    |
 | ---- | --------- | ---------- | ----------------------------- |
@@ -124,11 +124,11 @@ Older turns accessed more frequently — **expected behavior confirmed.**
 | 4    | 0.714     | 4th        | Normal query                  |
 | 5    | 0.692     | 5th        | Newly created                 |
 
-✅ Perfect ranking consistency.
-
+ Perfect ranking consistency.
+ 
 ---
 
-### 5️⃣ **Context Summary & Entities**
+### **Context Summary & Entities**
 
 * Turn 3 generated **context_summary** successfully.
 * Summarized turns 1–3 coherently.
@@ -136,15 +136,14 @@ Older turns accessed more frequently — **expected behavior confirmed.**
 
 ---
 
-### 6️⃣ **Embeddings Check**
+### **Embeddings Check**
 
 * All embeddings confirmed as **768-dimensional** (from `gte-multilingual-base`).
-
-✅ Embedding integrity verified.
+ Embedding integrity verified.
 
 ---
 
-## 🎯 Mathematical Verification Example (Turn 2)
+## Mathematical Verification Example (Turn 2)
 
 **Given:**
 
@@ -164,18 +163,17 @@ composite = (0.4 × decay) + (0.3 × similarity) + (0.2 × saliency) + (0.1 × f
 ```
 = (0.4×0.761) + (0.3×0.803) + (0.2×0.9) + (0.1×0.277)
 = 0.304 + 0.241 + 0.180 + 0.028
-= 0.753 ✅
+= 0.753 
 ```
-
-✅ Matches database value: **0.753330269480231**
+ Matches database value: **0.753330269480231**
 
 ---
 
-## 🧾 Summary
+##  Summary
 
-* ✅ All computed metrics validated (saliency, frequency, similarity, decay, composite)
-* ✅ Context and entity systems working as designed
-* ✅ Perfect alignment with expected mathematical and behavioral models
-* ✅ No anomalies or inconsistencies detected
+*  All computed metrics validated (saliency, frequency, similarity, decay, composite)
+*  Context and entity systems working as designed
+*  Perfect alignment with expected mathematical and behavioral models
+*  No anomalies or inconsistencies detected
 
-📈 **Conclusion:** The Chat Memory System performs with full accuracy and logical consistency across all test cases.
+ **Conclusion:** The Chat Memory System performs with full accuracy and logical consistency across all test cases.
